@@ -20,6 +20,7 @@ For this input, the following annotation should be respected. Note the position 
 ![Example Pacte](pictures/pacte.xml.png)
 
 "Why every separators can be untagged? Because it is the purpose and strength of the CRF model to learn that different separator tokens are transitions between two fields. There is no need to tell the CRF that something is a separator, because it is apparent from the actual data. It is also more efficient to label all the separator with a neutral label" *Patrice Lopez*
+
 In the case of grobid-dictionaries, these separators could be just not annotated and then they will be automatically considered as tagged with \<pc> element. In case, of automatically generated annotated data, these seperators are annotated with <pc> element. 
 A \<pc> tag should be removed, if the seperator (dot, coma, pipes,..) doe not represent a transition between two fields. 
 
