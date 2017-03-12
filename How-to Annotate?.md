@@ -1,8 +1,11 @@
 Welcome to the annotation guidelines of grobid-dictionaries!
 
-## TEI & Annotation 
+## Generation of Pre-Annotated Data
 
-The annotated data used for training and the final TEI ouput are slightly different.
+It is highly recommended to use the automatic generation of pre-annotated data that grobid-dictionaries provides. This is due to the fact that the annotated data used for training and the final TEI ouput are slightly different. Line breaks, for instance, are captured in the training data but do not figure in the final TEI output. Moreover, copy/paste text from PDF documents can generate or modify some text, depending on the used operating system.
+
+The annotation is then about moving, adding, removing TEI tags in the pre-annotated text. Text, spaces or line breaks must not be added or removed from the text to be annotated, extracted from the original document by grobid-dictionaries.
+ 
 
 
 
@@ -19,40 +22,61 @@ For this input, the following annotation should be respected. Note the position 
 
 ![Example Pacte](pictures/pacte.xml.png)
 
-"Why every separators can be untagged? Because it is the purpose and strength of the CRF model to learn that different separator tokens are transitions between two fields. There is no need to tell the CRF that something is a separator, because it is apparent from the actual data. It is also more efficient to label all the separator with a neutral label" *Patrice Lopez*
+"Why every separators can be untagged? Because it is the purpose and strength of the CRF model to learn that different separator tokens are transitions between two fields. There is no need to tell the CRF that something is a separator, because it is apparent from the actual data. It is also more efficient to label all the separator with a neutral label" [*Patrice Lopez*](https://github.com/kermitt2)
 
 In the case of grobid-dictionaries, these separators could be just not annotated and then they will be automatically considered as tagged with \<pc> element. In case, of automatically generated annotated data, these seperators are annotated with <pc> element. 
 A \<pc> tag should be removed, if the seperator (dot, coma, pipes,..) doe not represent a transition between two fields. 
 
-## Cascading annotation
+## Cascading Annotation
 
 Grobid does not support the sequence annotation of nested structures. This implies the need to have annotated data that do not contain nested TEI elements (the root element of the level and \<lb/> do not count).
 In the follwing sections, an example of annotation of raw document and raw text could be followed for each level:
 
 ### Dictionary Segmentation
 Four TEI elements could be used in this level:
-* \<header>
-* \<body>
-* \<footer>
-* \<other>
 
-*N:B:* sdef
+* \<header>: surrounds the header block of a dictionary page. Such a block could contain, for instance, the page number, the first and the last headword on the current page,...
+* \<body>: defines the limits of the main part of the dictionary that contains the lexical entries
+* \<footer>: surrounds the footer block of a dictionary page. Such a block could contain, for instance, the page number, the first and the last headword on the current page,...
+* \<other>: could be used to annotate any text sequence that does not belong to any of the previous blocks. 
+
+
+*N:B:* The TEI body element is used for a different purpose in this level. But for the structured output, it is replaced by the convenient TEI element : \<ab>   
 
 ### Dictionary Body Segmentation
 Two TEI elements could be used in this level:
-* \<entry>
-* \<other>
+
+* \<entry>: defines the limits of each lexical entries
+* \<other>: could be used to annotate any text sequence that does not represent a lexical entry. 
+
 ### Lexical Entry
 Four TEI elements could be used in this level:
-* \<form>
-* \<etym>
-* \<sense>
-* \<re>
-* \<other>
+
+* \<form>: surrounds the grammatical and morphological information related to **the headword** such as POS and pronunciation. Information related to the sense level, should not be annotated at this level
+* \<etym>: surrounds the etymology information of the headword, such as etymon and origin of the word.
+* \<sense>: is placed at the border of the **sense block**. Information like sense definitions, examples, synonyms are typical content of this block.  
+* \<re>: is used to annotate related entries and their belonging information. Such information should not be annotated at this level, if it is included in a sense block
+* \<other>: could be used to annotate any text sequence that does not belong to any of the previous blocks. 
+
+The following examples illustrate how these annotations could be applied to the raw text of a lexical entry:
+#### Example 1:
 
 ![Example LE](pictures/aloneBasicEnglish.png)
 
-becomes 
+is annotated this way: 
 
 
-![Example LE](pictures/LE.png)
+![Example LE](pictures/aloneXML.png)
+
+Note here the \<pc> element in the beginning of the entry, which capture an anomaly related to the codification of headwords in this sample.
+According to the markup system of this dictionary, **leave alone** and **get it alone** are related entries that represent idioms. This means that are related to the whole entry and consequently should be annotated at this level.
+
+#### Example 2:
+![argument](pictures/arrest.png)
+
+is annotated this way: 
+
+
+![kh](pictures/arrestXML.png)
+
+Note here, the related entry like **under arrest** is not annotated at this level, since it belongs to the sense of the lexical entry as a noun.   
