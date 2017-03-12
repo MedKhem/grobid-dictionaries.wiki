@@ -50,7 +50,7 @@ Two TEI elements could be used in this level:
 * \<other>: could be used to annotate any text sequence that does not represent a lexical entry. 
 
 ### Lexical Entry
-Four TEI elements could be used in this level:
+Five TEI elements could be used in this level:
 
 * \<form>: surrounds the grammatical and morphological information related to **the headword** such as POS and pronunciation. Information related to the sense level, should not be annotated at this level
 * \<etym>: surrounds the etymology information of the headword, such as etymon and origin of the word.
@@ -80,3 +80,5 @@ is annotated this way:
 ![kh](pictures/arrestXML.png)
 
 Note here, the related entry like **under arrest** is not annotated at this level, since it belongs to the sense of the lexical entry as a noun.   
+
+N:B: As shown in the examples, for all the levels, \<pc> element could be used to annotate separators or punctuation outside the principal fields of the level.
