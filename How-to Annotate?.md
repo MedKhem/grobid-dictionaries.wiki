@@ -62,7 +62,7 @@ The following examples illustrate how these annotations could be applied to the 
 #### Example 1: 
 
 ![Example LE](pictures/aloneBasicEnglish.png)
-_EASIER ENGLISH BASIC DICTIONARY - SECOND EDITION - Page 9_
+*EASIER ENGLISH BASIC DICTIONARY-SECOND EDITION (Page 9)*
 
 The corresponding annotation to the above excerpt should look like: 
 
@@ -74,7 +74,7 @@ According to the markup system of this dictionary, **leave alone** and **get it 
 
 #### Example 2:
 ![argument](pictures/arrest.png)
-*EASIER ENGLISH BASIC DICTIONARY - SECOND EDITION - Page 16*
+*EASIER ENGLISH BASIC DICTIONARY-SECOND EDITION (Page 16)*
 
 
 The corresponding annotation to the above excerpt should look like: 
