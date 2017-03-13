@@ -62,6 +62,7 @@ The following examples illustrate how these annotations could be applied to the 
 #### Example 1: 
 
 ![Example LE](pictures/aloneBasicEnglish.png)
+
 **Source:** *Easier English Basic Dictionary-Second Edition (page 9)*
 
 The corresponding annotation to the above excerpt should look like: 
