@@ -9,7 +9,7 @@ The annotation is then about moving, adding, removing TEI tags in the pre-annota
 
 
 
-## Different Element Boundaries 
+## Field Transition and Separators
 The CRF models that GROBID uses, are very sensitive for each token that belongs to the labeled sequence. The following example illustrates how the raw text of lexical entry should be annotated:
 
 >pacte [pakt] n. m. (lat.pactum; d e pacisci, faire un pacte). Accord, convention entre Etats ou entre particuliers :
@@ -25,7 +25,7 @@ For this input, the following annotation should be respected. Note the position 
 "Why every separators can be untagged? Because it is the purpose and strength of the CRF model to learn that different separator tokens are transitions between two fields. There is no need to tell the CRF that something is a separator, because it is apparent from the actual data. It is also more efficient to label all the separator with a neutral label" [*Patrice Lopez*](https://github.com/kermitt2)
 
 In the case of grobid-dictionaries, these separators could be just not annotated and then they will be automatically considered as tagged with \<pc> element. In case, of automatically generated annotated data, these seperators are annotated with <pc> element. 
-A \<pc> tag should be removed, if the seperator (dot, coma, pipes,..) doe not represent a transition between two fields. 
+A \<pc> tag should be removed, if the seperator (dot, coma, pipes,..) do not represent a transition between two fields. 
 
 ## Cascading Annotation
 
@@ -59,11 +59,12 @@ Five TEI elements could be used in this level:
 * \<other>: could be used to annotate any text sequence that does not belong to any of the previous blocks. 
 
 The following examples illustrate how these annotations could be applied to the raw text of a lexical entry:
-#### Example 1:
+#### Example 1: 
 
 ![Example LE](pictures/aloneBasicEnglish.png)
+_EASIER ENGLISH BASIC DICTIONARY - SECOND EDITION - Page 9_
 
-is annotated this way: 
+The corresponding annotation to the above excerpt should look like: 
 
 
 ![Example LE](pictures/aloneXML.png)
@@ -73,8 +74,10 @@ According to the markup system of this dictionary, **leave alone** and **get it 
 
 #### Example 2:
 ![argument](pictures/arrest.png)
+_EASIER ENGLISH BASIC DICTIONARY - SECOND EDITION - Page 16_
 
-is annotated this way: 
+
+The corresponding annotation to the above excerpt should look like: 
 
 
 ![kh](pictures/arrestXML.png)
