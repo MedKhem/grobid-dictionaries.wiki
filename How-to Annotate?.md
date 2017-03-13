@@ -74,7 +74,7 @@ According to the markup system of this dictionary, **leave alone** and **get it 
 
 #### Example 2:
 ![argument](pictures/arrest.png)
-_EASIER ENGLISH BASIC DICTIONARY - SECOND EDITION - Page 16_
+*EASIER ENGLISH BASIC DICTIONARY - SECOND EDITION - Page 16*
 
 
 The corresponding annotation to the above excerpt should look like: 
