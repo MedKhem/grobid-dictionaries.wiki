@@ -70,8 +70,8 @@ The corresponding annotation to the above excerpt should look like:
 
 ![Example LE](pictures/aloneXML.png)
 
-Note here the \<pc> element in the beginning of the entry, which capture an anomaly related to the codification of headwords in this sample.
-According to the markup system of this dictionary, **leave alone** and **get it alone** are related entries that represent idioms. This means that are related to the whole entry and consequently should be annotated at this level.
+Note here the \<pc> element in the beginning of the entry, which annotates an anomaly related to the codification of headwords in bold in this sample.
+According to the markup system of this dictionary, **leave alone** and **get it alone** are related entries that represent idioms. This means that they are related to the whole entry and consequently should be annotated at this level.
 
 #### Example 2:
 ![argument](pictures/arrest.png)
