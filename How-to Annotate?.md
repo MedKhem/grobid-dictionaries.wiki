@@ -87,3 +87,19 @@ The corresponding annotation to the above excerpt should look like:
 Note here, the related entry like **under arrest** is not annotated at this level, since it belongs to the sense of the lexical entry as a noun.   
 
 N:B: As shown in the examples, for all the levels, \<pc> element could be used to annotate separators or punctuation outside the principal fields of the level.
+
+## Choice of the Data to Annotate 
+
+The data to annotate should varied as much as possible to train the model on different scenarios and exceptional cases
+
+### Dictionary Segmentation
+
+The pages to annotate should not be annotated separately. In other terms, a set of pages should be annotated at once. The different annotated sets should contain at least one starting pair page and one impair page. This is not related to the page number itself, rather to the position of the text on the each category of the pages. 
+
+### Dictionary Body Segmentation
+
+The main p
+
+### Lexical Entry
+
+The pages to
