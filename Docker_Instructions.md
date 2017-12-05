@@ -62,7 +62,7 @@ You can see the running application in your web browser under:
 To shutdown the server, you need to press 
 ```ctrl + c```
  
-6. To generate training data from your dictionary, copy the pdf directory corresponding to the target model and paste it under the corresponding model location under your toyData.   
+6. To generate training data from your dictionary, copy the [pdf directory](https://drive.google.com/drive/folders/1I83_WJeDBwP_076U3OHv_LryiiRV1w9F?usp=sharing) corresponding to the target model and paste it under the corresponding model location under your toyData.   
    
 For **Dictionary Segmentation** model:
 ```bash
