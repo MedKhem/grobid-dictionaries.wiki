@@ -2,7 +2,7 @@
 1. Get docker
  * For Windows Users download from [this link](https://docs.docker.com/toolbox/toolbox_install_windows/)
  * For macOS Users download stable version from [this link](https://docs.docker.com/docker-for-mac/install/)
- * For macOS Users follow the instructions in [this link](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/)
+ * For Linux Users follow the instructions in [this link](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/)
  
 
 2. You need the 'toyData' directory to create dummy models. You could get it from the [github repository](https://github.com/MedKhem/grobid-dictionaries)
