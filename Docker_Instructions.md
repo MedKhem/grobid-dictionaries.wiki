@@ -15,7 +15,7 @@ docker pull medkhem/grobid-dictionaries:1
 
 * For macOS users:
 ```bash
-docker run -v PATH_TO_YOUR_TOYDATA/toyData:/grobid/grobid-dictionaries/resources -p 8080:8080 -it medkhem/grobid-dictionaries:1 bash```
+docker run -v PATH_TO_YOUR_TOYDATA/toyData:/grobid/grobid-dictionaries/resources -p 8080:8080 -it medkhem/grobid-dictionaries:1 bash
 ```
 
 * For Windows users: 
