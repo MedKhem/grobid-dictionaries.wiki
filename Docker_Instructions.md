@@ -4,11 +4,14 @@
  * For macOS Users download stable version from [this link](https://docs.docker.com/docker-for-mac/install/)
  * For Linux Users follow the instructions in [this link](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/)
  
-
-2. You need the 'toyData' directory to create dummy models. You could get it from the [github repository](https://github.com/MedKhem/grobid-dictionaries)
+2. Run in your terminal 
+```bash
+docker pull medkhem/grobid-dictionaries:1
+```
+3. You need the 'toyData' directory to create dummy models. You could get it from the [github repository](https://github.com/MedKhem/grobid-dictionaries)
  
 
-3. We could now run our image and having the 'toyData' and 'resources' as shared volumes between your machine and the container. Whatever you do in on of these directories, it's applied to both of them
+4. We could now run our image and having the 'toyData' and 'resources' as shared volumes between your machine and the container. Whatever you do in on of these directories, it's applied to both of them
 
 * For macOS users:
 ```bash
@@ -19,7 +22,7 @@ docker run -v PATH_TO_YOUR_TOYDATA/toyData:/grobid/grobid-dictionaries/resources
 ```bash
 docker run -v //c/Users/YOUR_USERNAME/Desktop/toyData:/grobid/grobid-dictionaries/resources -p 8080:8080 -it medkhem/grobid-dictionaries:1 bash```
 ```
-4. Create the first three models with the toyData by running these commands
+5. Create the first three models with the toyData by running these commands
 
 For **Dictionary Segmentation** model:
 ```bash
@@ -51,7 +54,7 @@ For the second stage model of processing etymology information (**Etym** model):
 ```
 
 
-5. Run the web service to see the output of the dummy models 
+6. Run the web service to see the output of the dummy models 
 
 ```bash
 > mvn -Dmaven.test.skip=true jetty:run-war
@@ -62,7 +65,7 @@ You can see the running application in your web browser under:
 To shutdown the server, you need to press 
 ```ctrl + c```
  
-6. To generate training data from your dictionary, copy the [pdf directory](https://drive.google.com/drive/folders/1I83_WJeDBwP_076U3OHv_LryiiRV1w9F?usp=sharing) corresponding to the target model and paste it under the corresponding model location under your toyData.   
+7. To generate training data from your dictionary, copy the [pdf directory](https://drive.google.com/drive/folders/1I83_WJeDBwP_076U3OHv_LryiiRV1w9F?usp=sharing) corresponding to the target model and paste it under the corresponding model location under your toyData.   
    
 For **Dictionary Segmentation** model:
 ```bash
@@ -101,12 +104,12 @@ For **Etym** model:
 It is possible also to generate pre-annotations using the current model, to be corrected afterwards (this mode is recommended when the model to be trained is becoming more precise). To do so, the latest token of the above commands should include *Annotated*. 
 For example:  *createTrainingDictionarySegmentation* -> *createAnnotatedTrainingDictionarySegmentation*
 
-7. Annotate your files 
+8. Annotate your files 
 
-8. Move your **tei.xml** files under tei directory and the rest (except rng and css files) under **raw**  
+9. Move your **tei.xml** files under tei directory and the rest (except rng and css files) under **raw**  
 
-9. Train the first model
+10. Train the first model
 
-10. Don't forget to put the same files under evaluation
+11. Don't forget to put the same files under evaluation
 
-11. Run the web app to see the result 
+12. Run the web app to see the result 
