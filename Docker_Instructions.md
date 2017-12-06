@@ -22,33 +22,33 @@ docker run -v PATH_TO_YOUR_TOYDATA/toyData:/grobid/grobid-dictionaries/resources
 ```bash
 docker run -v //c/Users/YOUR_USERNAME/Desktop/toyData:/grobid/grobid-dictionaries/resources -p 8080:8080 -it medkhem/grobid-dictionaries:1 bash
 ```
-5. Create the first three models with the toyData by running these commands
+5. Create the first models with the toyData by running these commands
 
-For **Dictionary Segmentation** model:
+For **Dictionary Segmentation** model, run:
 ```bash
 > mvn generate-resources -P train_dictionary_segmentation -e
 ```
-For **Dictionary Body Segmentation** model:
+For **Dictionary Body Segmentation** model, run:
 ```bash
 > mvn generate-resources -P train_dictionary_body_segmentation -e
 ```
-For **Lexical Entry** model:
+For **Lexical Entry** model, run:
 ```bash
 > mvn generate-resources -P train_lexicalEntries -e
 ```
-For **Form** model:
+For **Form** model, run:
 ```bash
 > mvn generate-resources -P train_form -e
 ```
-For **Sense** model:
+For **Sense** model, run:
 ```bash
 > mvn generate-resources -P train_sense -e
 ```
-For the first stage model of processing etymology information (**EtymQuote** model):
+For the first stage model of processing etymology information (**EtymQuote** model), run:
 ```bash
 > mvn generate-resources -P train_etymQuote -e
 ```
-For the second stage model of processing etymology information (**Etym** model):
+For the second stage model of processing etymology information (**Etym** model), run:
 ```bash
 > mvn generate-resources -P train_etym -e
 ```
@@ -69,31 +69,31 @@ To shutdown the server, you need to press
    
 For **Dictionary Segmentation** model:
 ```bash
-> java -jar /grobid/grobid-dictionaries/target/grobid-dictionaries-0.4.3-SNAPSHOT.one-jar.jar -dIn PATH_TO_THE_INPUT_PDF_FILE_OR_DIRECTORY  -dOut PATH-TO-OUTPUT-DIRECTORY -exe createTrainingDictionarySegmentation
+> java -jar /grobid/grobid-dictionaries/target/grobid-dictionaries-0.4.3-SNAPSHOT.one-jar.jar -dIn resources/DIRECTORY_OF_YOUR_PDF  -dOut resources -exe createTrainingDictionarySegmentation
 ```
 For **Dictionary Body Segmentation** model:
 ```bash
-> java -jar grobid/grobid-dictionaries/target/grobid-dictionaries-0.4.3-SNAPSHOT.one-jar.jar -dIn PATH_TO_THE_INPUT_PDF_FILE_OR_DIRECTORY  -dOut PATH-TO-OUTPUT-DIRECTORY -exe createTrainingDictionaryBodySegmentation
+> java -jar grobid/grobid-dictionaries/target/grobid-dictionaries-0.4.3-SNAPSHOT.one-jar.jar -dIn resources/DIRECTORY_OF_YOUR_PDF  -dOut resources -exe createTrainingDictionaryBodySegmentation
 ```
 For **Lexical Entry** model:
 ```bash
-> java -jar /grobid/grobid-dictionaries/target/grobid-dictionaries-0.4.3-SNAPSHOT.one-jar.jar -dIn PATH_TO_THE_INPUT_PDF_FILE_OR_DIRECTORY  -dOut PATH-TO-OUTPUT-DIRECTORY -exe createTrainingLexicalEntry
+> java -jar /grobid/grobid-dictionaries/target/grobid-dictionaries-0.4.3-SNAPSHOT.one-jar.jar -dIn resources/DIRECTORY_OF_YOUR_PDF  -dOut resources -exe createTrainingLexicalEntry
 ```
 For **Form** model:
 ```bash
-> java -jar /grobid/grobid-dictionaries/target/grobid-dictionaries-0.4.3-SNAPSHOT.one-jar.jar -dIn PATH_TO_THE_INPUT_PDF_FILE_OR_DIRECTORY  -dOut PATH-TO-OUTPUT-DIRECTORY -exe createTrainingForm
+> java -jar /grobid/grobid-dictionaries/target/grobid-dictionaries-0.4.3-SNAPSHOT.one-jar.jar -dIn resources/DIRECTORY_OF_YOUR_PDF  -dOut resources -exe createTrainingForm
 ```
 For **Sense** model:
 ```bash
-> java -jar /grobid/grobid-dictionaries/target/grobid-dictionaries-0.4.3-SNAPSHOT.one-jar.jar -dIn PATH_TO_THE_INPUT_PDF_FILE_OR_DIRECTORY  -dOut PATH-TO-OUTPUT-DIRECTORY -exe createTrainingSense
+> java -jar /grobid/grobid-dictionaries/target/grobid-dictionaries-0.4.3-SNAPSHOT.one-jar.jar -dIn resources/DIRECTORY_OF_YOUR_PDF  -dOut resources -exe createTrainingSense
 ```
 For **EtymQuote** model:
 ```bash
-> java -jar /grobid/grobid-dictionaries/target/grobid-dictionaries-0.4.3-SNAPSHOT.one-jar.jar -dIn PATH_TO_THE_INPUT_PDF_FILE_OR_DIRECTORY  -dOut PATH-TO-OUTPUT-DIRECTORY -exe createTrainingEtymQuote
+> java -jar /grobid/grobid-dictionaries/target/grobid-dictionaries-0.4.3-SNAPSHOT.one-jar.jar -dIn resources/DIRECTORY_OF_YOUR_PDF  -dOut resources -exe createTrainingEtymQuote
 ```
 For **Etym** model:
 ```bash
-> java -jar /grobid/grobid-dictionaries/target/grobid-dictionaries-0.4.3-SNAPSHOT.one-jar.jar -dIn PATH_TO_THE_INPUT_PDF_FILE_OR_DIRECTORY  -dOut PATH-TO-OUTPUT-DIRECTORY -exe createTrainingEtym
+> java -jar /grobid/grobid-dictionaries/target/grobid-dictionaries-0.4.3-SNAPSHOT.one-jar.jar -dIn resources/DIRECTORY_OF_YOUR_PDF  -dOut resources -exe createTrainingEtym
 ```
 
 * If you are using macOS, you might need to remove './DS_Store' file, which blocks the jar to run (thniking that it's a pdf)
