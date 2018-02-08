@@ -60,7 +60,12 @@ For the second stage model of processing etymology information (**Etym** model),
 ```bash
 > mvn -Dmaven.test.skip=true jetty:run-war
    ```
-You can see the running application in your web browser under:
+You can see the running application in your web browser: 
+
+* For Windows under, your 8080 port should be free to see the web application on the address:
+```http://192.168.99.100:8080```
+
+* For MacOs, the web application is running on the address:   
 ```http://localhost:8080```
 
 To shutdown the server, you need to press 
