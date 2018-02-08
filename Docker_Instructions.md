@@ -74,7 +74,7 @@ For **Dictionary Segmentation** model:
 ```
 For **Dictionary Body Segmentation** model:
 ```bash
-> java -jar grobid/grobid-dictionaries/target/grobid-dictionaries-0.4.3-SNAPSHOT.one-jar.jar -dIn resources/DIRECTORY_OF_YOUR_PDF  -dOut resources -exe createTrainingDictionaryBodySegmentation
+> java -jar /grobid/grobid-dictionaries/target/grobid-dictionaries-0.4.3-SNAPSHOT.one-jar.jar -dIn resources/DIRECTORY_OF_YOUR_PDF  -dOut resources -exe createTrainingDictionaryBodySegmentation
 ```
 For **Lexical Entry** model:
 ```bash
