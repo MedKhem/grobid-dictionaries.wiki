@@ -23,7 +23,7 @@ docker run -v PATH_TO_YOUR_TOYDATA/toyData:/grobid/grobid-dictionaries/resources
 ```bash
 docker run -v //c/Users/YOUR_USERNAME/Desktop/toyData:/grobid/grobid-dictionaries/resources -p 8080:8080 -it medkhem/grobid-dictionaries bash
 ```
-5. Create the first models with the toyData by running these commands
+5. Create/train the first models with the toyData by running these commands
 
 For **Dictionary Segmentation** model, run:
 ```bash
@@ -62,7 +62,7 @@ For the second stage model of processing etymology information (**Etym** model),
    ```
 You can see the running application in your web browser: 
 
-* For Windows under, your 8080 port should be free to see the web application on the address:
+* For Windows, your 8080 port should be free to see the web application on the address:
 ```http://192.168.99.100:8080```
 
 * For MacOs, the web application is running on the address:   
