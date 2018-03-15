@@ -86,6 +86,26 @@ The corresponding annotation to the above excerpt should look like:
 
 Note here, the related entry like **under arrest** is not annotated at this level, since it belongs to the sense of the lexical entry as a noun.   
 
+### Etymology extension
+The etymological information is processed by two successive parsers. 
+####EtymQuote
+
+It represents the first level of segmentation, where the \<etym> construct from the previous level is going to be analysed to catch quotes.
+Therefore a \<quote> element should be used to annotate all the quotes. And the rest, excluding punctuation marks, should be annotated with \<seg> elements.
+
+Untagged text will be considered by default as punctuation and will be marked in the final TEI output as /<pc>
+
+####Etym
+In this level, \<quote> and \<seg> elements are going to be parsed to extract:
+
+*  \<def>: a definition, i. e. a semantic description (gloss or paraphrase) associated with a given wordform
+*  \<lang>: a language identifier (often abbreviated)
+*  \<mentioned>: a mentioned wordform in any language, i. e. a wordform that is considered in the etymological description
+*  \<bibl>: a bibliographic citation (typically a scribal abbreviation)
+*  \<dictScrap>: unclassified text 
+
+Unlike the previous level, untagged text won't be considered as \<pc> and will figure in the final TEI output without any tag.
+
 N:B: As shown in the examples, for all the levels, \<pc> element could be used to annotate separators or punctuation outside the principal fields of the level.
 
 ## Choice of the Data to Annotate 
