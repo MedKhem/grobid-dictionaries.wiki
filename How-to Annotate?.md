@@ -93,7 +93,7 @@ The etymological information is processed by two successive parsers.
 It represents the first level of segmentation, where the \<etym> construct from the previous level is going to be analysed to catch quotes.
 Therefore a \<quote> element should be used to annotate all the quotes. And the rest, excluding punctuation marks, should be annotated with \<seg> elements.
 
-Untagged text will be considered by default as punctuation and will be marked in the final TEI output as /<pc>
+Untagged text will be considered by default as punctuation and will be marked in the final TEI output as \<pc>
 
 #### Etym
 In this level, \<quote> and \<seg> elements are going to be parsed to extract:
