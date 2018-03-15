@@ -88,14 +88,14 @@ Note here, the related entry like **under arrest** is not annotated at this leve
 
 ### Etymology extension
 The etymological information is processed by two successive parsers. 
-####EtymQuote
+#### EtymQuote
 
 It represents the first level of segmentation, where the \<etym> construct from the previous level is going to be analysed to catch quotes.
 Therefore a \<quote> element should be used to annotate all the quotes. And the rest, excluding punctuation marks, should be annotated with \<seg> elements.
 
 Untagged text will be considered by default as punctuation and will be marked in the final TEI output as /<pc>
 
-####Etym
+#### Etym
 In this level, \<quote> and \<seg> elements are going to be parsed to extract:
 
 *  \<def>: a definition, i. e. a semantic description (gloss or paraphrase) associated with a given wordform
