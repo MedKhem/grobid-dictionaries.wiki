@@ -9,6 +9,19 @@
 ```bash
 docker pull medkhem/grobid-dictionaries
 ```
+If the image pull was successful, your terminal should show something similar to the below screenshot 
+ ![sp](pictures/pullSuccess.png)
+ 
+And to make sure that you have all the setup necessary for the following steps (3 onwards), try to run the following command
+```bash
+docker run -it medkhem/grobid-dictionaries bash
+```
+
+Your terminal should look like the following screenshot
+![sr](pictures/runSuccess.png)
+
+Do not forget to exit this image test, before starting with step 3, by simply writing "exit" and typing Enter 
+ 
 3. You need the 'toyData' directory to create dummy models. You could get it from the [github repository](https://github.com/MedKhem/grobid-dictionaries)
  
 
