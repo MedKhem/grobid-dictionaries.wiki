@@ -32,11 +32,18 @@ Do not forget to exit this image test, before starting with step 3, by simply wr
 docker run -v PATH_TO_YOUR_TOYDATA/toyData:/grobid/grobid-dictionaries/resources -p 8080:8080 -it medkhem/grobid-dictionaries bash
 ```
 
-* For Windows users: 
+* For Windows 7 users: 
 ```bash
 docker run -v //c/Users/YOUR_USERNAME/Desktop/toyData:/grobid/grobid-dictionaries/resources -p 8080:8080 -it medkhem/grobid-dictionaries bash
 ```
-5. Create/train the first models with the toyData by running these commands
+
+* For Windows 10 Pro users: 
+```bash
+docker run -v C:/Users/YOUR_USERNAME/Desktop/toyData:/grobid/grobid-dictionaries/resources -p 8080:8080 -it medkhem/grobid-dictionaries bash
+```
+
+
+5. Create/train models by running these commands
 
 For **Dictionary Segmentation** model, run:
 ```bash
@@ -68,23 +75,23 @@ mvn generate-resources -P train_etym -e
 ```
 
 
-6. Run the web service to see the output of the dummy models 
+6. Run the web service to see the output of the models 
 
 ```bash
 mvn -Dmaven.test.skip=true jetty:run-war
    ```
 You can see the running application in your web browser: 
 
-* For Windows, your 8080 port should be free to see the web application on the address:
+* For Windows 7, your 8080 port should be free to see the web application on the address:
 ```http://192.168.99.100:8080```
 
-* For MacOs, the web application is running on the address:   
+* For Linux, MacOs and Windows 10, the web application is running on the address:   
 ```http://localhost:8080```
 
 To shutdown the server, you need to press 
 ```ctrl + c```
  
-7. To generate training data from your dictionary, copy the [pdf directory](https://drive.google.com/drive/folders/1I83_WJeDBwP_076U3OHv_LryiiRV1w9F?usp=sharing) corresponding to the target model and paste it under the corresponding model location under your toyData.   
+7. To create training data from your dictionary, copy the [pdf directory](https://drive.google.com/drive/folders/1I83_WJeDBwP_076U3OHv_LryiiRV1w9F?usp=sharing) corresponding to the target model and paste it under the corresponding model location under your toyData.   
    
 For **Dictionary Segmentation** model:
 ```bash
@@ -125,10 +132,10 @@ For example:  *createTrainingDictionarySegmentation* -> *createAnnotatedTraining
 
 8. Annotate your files 
 
-9. Move your **tei.xml** files under your _toyData/MODEL_NAME/corpus/tei_ directory and the rest (except rng and css files) under your _toyData/MODEL_NAME/corpus/raw_ directory  
+9. Move your **tei.xml** files under your _toyData/dataset/MODEL_NAME/corpus/tei_ directory and the rest (except rng and css files) under your _toyData/MODEL_NAME/corpus/raw_ directory  
 
 10. Train the model (step 5)
 
-11. Don't forget to put the same files under evaluation. **tei.xml** files under your _toyData/MODEL_NAME/evaluation/tei_ directory and the rest (except rng and css files) under your _toyData/MODEL_NAME/evaluation/raw_ directory. If you have carried out your annotation correctly, you must see 100% in your the evaluation table displayed at the end of the model training  
+11. Don't forget to put the same files under evaluation. **tei.xml** files under your _toyData/dataset/MODEL_NAME/evaluation/tei_ directory and the rest (except rng and css files) under your _toyData/MODEL_NAME/evaluation/raw_ directory. If you have carried out your annotation correctly, you must see 100% in your the evaluation table displayed at the end of the model training  
 
 12. Run the web app to see the result 
