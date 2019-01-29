@@ -35,9 +35,9 @@ In the follwing sections, an example of annotation of raw document and raw text 
 ### Dictionary Segmentation
 Four TEI elements could be used in this level:
 
-* \<header>: surrounds the header block of a dictionary page. Such a block could contain, for instance, the page number, the first and the last headword on the current page,...
+* \<headnot>: surrounds the header block of a dictionary page. Such a block could contain, for instance, the page number, the first and the last headword on the current page,...
 * \<body>: defines the limits of the main part of the dictionary that contains the lexical entries
-* \<footer>: surrounds the footer block of a dictionary page. Such a block could contain, for instance, the page number, the first and the last headword on the current page,...
+* \<footnote>: surrounds the footer block of a dictionary page. Such a block could contain, for instance, the page number, the first and the last headword on the current page,...
 * \<dictScrap>: could be used to annotate any text sequence that does not belong to any of the previous blocks. 
 
 
@@ -56,6 +56,7 @@ Five TEI elements could be used in this level:
 * \<etym>: surrounds the etymology information of the headword, such as etymon and origin of the word.
 * \<sense>: is placed at the border of the **sense block**. Information like sense definitions, examples, synonyms are typical content of this block.  
 * \<re>: is used to annotate related entries and their belonging information. Such information should not be annotated at this level, if it is included in a sense block
+* \<xr>: is used to annotate cross reference mentions
 * \<dictScrap>: could be used to annotate any text sequence that does not belong to any of the previous blocks. 
 
 The following examples illustrate how these annotations could be applied to the raw text of a lexical entry:
