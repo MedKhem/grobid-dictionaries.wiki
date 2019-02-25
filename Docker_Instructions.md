@@ -78,7 +78,7 @@ mvn generate-resources -P train_etym -e
 6. Run the web service to see the output of the models 
 
 ```bash
-mvn -Dmaven.test.skip=true jetty:run-war
+mvn -DskipTests jetty:run-war
    ```
 You can see the running application in your web browser: 
 
